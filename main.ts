@@ -1,5 +1,4 @@
-// The 3 A.M. Refactor Commit Message: one cheerful, certain,
-// slightly alarming sentence from an agent nobody asked.
+// 3 A.M. refactor commit: cheerful, certain, slightly alarming.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
